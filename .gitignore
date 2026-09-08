@@ -1,0 +1,18 @@
+# Environment
+.venv/
+__pycache__/
+*.pyc
+
+# Model weights (downloaded on first run, ~3 GB)
+models/
+
+# Bundled FFmpeg shared DLLs
+ffmpeg-shared/
+
+# Generated media / working files
+downloads/
+speech/
+transcripts/
+
+# Local tool config
+.claude/settings.local.json
