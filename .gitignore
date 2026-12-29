@@ -14,5 +14,17 @@ downloads/
 speech/
 transcripts/
 
+# Personal voice recordings (never commit someone's voice)
+original-voices/
+voices/
+
 # Local tool config
 .claude/settings.local.json
+
+# Personal playground state (presets point at your own voice files)
+voice_presets.json
+
+# Personal test scripts (only the sample is published)
+scripts/*
+!scripts/sample.txt
+brag-output/

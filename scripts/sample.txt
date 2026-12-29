@@ -1,0 +1,3 @@
+Hello, and welcome! This is a short sample script for testing voice cloning.
+Pick a reference clip of your own voice, run this script through it, and listen to the result.
+If it sounds natural, you are ready to narrate anything you like.

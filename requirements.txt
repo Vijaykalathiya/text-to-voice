@@ -4,7 +4,7 @@
 #
 # chatterbox-tts is installed with --no-deps because two of its declared deps are not needed here:
 #   spacy-pkuseg  - Chinese segmenter only; no py3.14 Windows wheel (needs MSVC to build)
-#   gradio        - only used by Chatterbox's demo app
+#   gradio        - pinned below instead (needed by playground.py)
 # Its remaining deps are listed explicitly in the "Chatterbox deps" block below.
 #
 # Torch is CPU-only here; for a GPU box install the CUDA build first, e.g.
@@ -32,3 +32,6 @@ pykakasi==2.3.0
 pyloudnorm
 omegaconf
 soundfile
+
+# Browser UI (playground.py)
+gradio>=6.8
